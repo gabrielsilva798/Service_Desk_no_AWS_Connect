@@ -181,10 +181,6 @@ flowchart TD
 - Opções da instância: Contact Lens (análises conversacionais), Customer Profiles, Cases e integração com Lex/Lambda.
 - Armazenamento (S3) para gravações de chamadas e dados do Contact Lens.
 
-![Configuração da instância do Amazon Connect](imagem/02_instancia_connect.png)
-
-> 📸 **Imagem 02 — Instância Connect:** tela de *Data storage / Telephony / Flows* da instância (Console AWS → Amazon Connect → instância).
-
 ### 5.2 Customer Profiles (base de funcionários)
 
 - Domínio do Customer Profiles associado à instância.
@@ -1018,9 +1014,6 @@ Configurado no início do fluxo (blocos *Definir comportamento de gravação e a
 | **Chat** | Análises do Contact Lens habilitadas · idioma `pt-BR` · **análise de sentimento** ligada · redação desativada |
 | **Voz** | Gravação de **agente e cliente** + gravação da URA · análises `PostContact` e `AutomatedInteraction` · idioma `pt-BR` · **análise de sentimento** ligada |
 
-![Configuração do Contact Lens no fluxo](imagem/11_contact_lens_config.png)
-
-> 📸 **Imagem 11 — Contact Lens:** blocos de gravação/análise do fluxo (chat e voz) e/ou a página de análise de uma conversa com transcrição e sentimento.
 
 ### 5.9 Fluxo de contato `Fluxo-ServiceDesk-TI-TESTE-Protocolo`
 
@@ -1031,17 +1024,7 @@ Fluxo do tipo *Contact flow* com 53 blocos. Estrutura de entrada:
 3. **Definir voz** `Ana Paula` e **idioma** `pt-BR`.
 4. **Triagem com Lex** (`ConnectParticipantWithLexBot`) com a mensagem de boas-vindas e ramificação por intenção.
 
-![Visão geral do fluxo no editor do Amazon Connect](imagem/12_fluxo_visao_geral.png)
-
-> 📸 **Imagem 12 — Fluxo completo:** editor do Connect com o fluxo inteiro (use *zoom to fit*), de preferência com as 4 ramificações visíveis.
-
 ![Ramo de recuperação de senha com OTP](imagem/13_fluxo_ramo_otp.png)
-
-> 📸 **Imagem 13 — Ramo `PasswordReset`:** Customer Profiles → Lambda `SEND_OTP` → verificação de canal (Lex/DTMF) → Lambda `VERIFY_OTP` → Cases → protocolo → fila.
-
-![Bloco Criar caso com categoria, prioridade e fila](imagem/14_fluxo_criar_caso.png)
-
-> 📸 **Imagem 14 — Bloco "Criar caso":** painel de propriedades mostrando template `ServiceDeskTI`, `case_reason`, prioridade e `assigned_queue`.
 
 ---
 
@@ -1147,11 +1130,6 @@ O supervisor acompanha os indicadores em **Analytics and optimization** (dashboa
 | Sentimento e transcrição | Contact Lens → pesquisa de contatos |
 
 > ⚠️ O Connect não traz um indicador de FCR pronto; ele é derivado (por exemplo, casos encerrados sem recontato do mesmo perfil em um período). Descreva aqui a fórmula escolhida pelo grupo.
-
-![Dashboard de métricas do supervisor](imagem/16_metricas_supervisor.png)
-
-> 📸 **Imagem 16 — Métricas:** dashboard/métricas históricas com TMA por fila e o painel usado para FCR.
-
 ---
 
 ## 10. Testes realizados
