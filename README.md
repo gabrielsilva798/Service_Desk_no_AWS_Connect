@@ -1023,9 +1023,6 @@ Fluxo do tipo *Contact flow* com 53 blocos. Estrutura de entrada:
 2. **Contact Lens – chat** → **Contact Lens – voz**.
 3. **Definir voz** `Ana Paula` e **idioma** `pt-BR`.
 4. **Triagem com Lex** (`ConnectParticipantWithLexBot`) com a mensagem de boas-vindas e ramificação por intenção.
-
-![Ramo de recuperação de senha com OTP](imagem/13_fluxo_ramo_otp.png)
-
 ---
 
 ## 6. Fluxo de atendimento detalhado
